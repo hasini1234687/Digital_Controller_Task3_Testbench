@@ -1,0 +1,9 @@
+<CodeBlock language="csv" editable>
+field_name,description,data_type,allowed_values
+case_id,Unique test case identifier,String,TC01-TC16
+reset,Active high reset signal,1-bit,0 or 1
+enable,Controller enable signal,1-bit,0 or 1
+input_a,First digital input,1-bit,0 or 1
+input_b,Second digital input,1-bit,0 or 1
+expected_output,Expected controller output,1-bit,0 or 1
+</CodeBlock>
