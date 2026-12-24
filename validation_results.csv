@@ -1,0 +1,7 @@
+<CodeBlock language="csv" editable>
+Test_ID,Test_Scenario,Expected_Result,Observed_Result,Status
+TC01,Normal active case,1,1,Pending simulation
+TC02,Normal inactive case,0,0,Pending simulation
+TC03,Missing input input_a=X,X,X,Pending simulation
+TC04,Invalid reset reset=X,X,X,Pending simulation
+</CodeBlock>
