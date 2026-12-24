@@ -1,0 +1,14 @@
+<CodeBlock language="text" editable>
+PASS: Expected=0 Observed=0
+PASS: Expected=0 Observed=0
+PASS: Expected=0 Observed=0
+PASS: Expected=0 Observed=0
+
+...remaining test results...
+
+SIMULATION SUMMARY
+PASS COUNT = 18
+FAIL COUNT = 0
+</CodeBlock>
+
+<text color="secondary" size="xs">This is an illustrative format, not verified simulator output. Your actual console may differ.</text>
