@@ -1,0 +1,19 @@
+<CodeBlock language="csv" editable>
+case_id,reset,enable,input_a,input_b,expected_output
+TC01,0,0,0,0,0
+TC02,0,0,0,1,0
+TC03,0,0,1,0,0
+TC04,0,0,1,1,0
+TC05,0,1,0,0,0
+TC06,0,1,0,1,0
+TC07,0,1,1,0,0
+TC08,0,1,1,1,1
+TC09,1,0,0,0,0
+TC10,1,0,0,1,0
+TC11,1,0,1,0,0
+TC12,1,0,1,1,0
+TC13,1,1,0,0,0
+TC14,1,1,0,1,0
+TC15,1,1,1,0,0
+TC16,1,1,1,1,0
+</CodeBlock>
