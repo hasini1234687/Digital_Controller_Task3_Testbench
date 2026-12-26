@@ -1,0 +1,34 @@
+SWYNEX TASK 03 - PYTHON REFERENCE TESTBENCH
+Supplied data cases: 16
+Additional validation cases: 3
+Total: 19 | PASS: 19 | FAIL: 0
+Results saved to: results/simulation-results.csv
+T01: expected=0, observed=0, PASS
+T02: expected=0, observed=0, PASS
+T03: expected=0, observed=0, PASS
+T04: expected=0, observed=0, PASS
+T05: expected=0, observed=0, PASS
+T06: expected=0, observed=0, PASS
+T07: expected=0, observed=0, PASS
+T08: expected=1, observed=1, PASS
+T09: expected=0, observed=0, PASS
+T10: expected=0, observed=0, PASS
+T11: expected=0, observed=0, PASS
+T12: expected=0, observed=0, PASS
+T13: expected=0, observed=0, PASS
+T14: expected=0, observed=0, PASS
+T15: expected=0, observed=0, PASS
+T16: expected=0, observed=0, PASS
+V01: expected=X, observed=X, PASS
+V02: expected=X, observed=X, PASS
+V03: expected=0, observed=0, PASS
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
